@@ -1,4 +1,5 @@
 # YouTube Title Virality Scorer
+**Live demo:** https://youtube-viral-title-analyzer-ds8y9mzicbgf9r3trkas7t.streamlit.app/
 
 Predicts how likely a YouTube title is to make an AI-education video **break out**, using a short, data-chosen list of keywords plus title structure. Built end to end: data collection from the YouTube Data API, a fair virality label, statistical keyword selection, model comparison, and a Streamlit app.
 
