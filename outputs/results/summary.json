@@ -1,0 +1,9 @@
+{
+  "best_model": "Logistic regression",
+  "n_keywords": 101,
+  "test": {
+    "roc_auc": 0.5879224642616738,
+    "pr_auc": 0.16143719404812829,
+    "precision_at_10": 0.2109375
+  }
+}

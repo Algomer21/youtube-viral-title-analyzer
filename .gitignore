@@ -1,0 +1,13 @@
+# Secrets: never commit your API key
+.env
+
+# Raw / intermediate data (large; re-create with the scripts)
+data/*.db
+data/*.parquet
+*.log
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
